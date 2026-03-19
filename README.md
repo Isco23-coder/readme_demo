@@ -258,7 +258,7 @@ app/
 ### Advanced Alchemy
 
 - [Repository pattern](https://docs.advanced-alchemy.litestar.dev/latest/usage/repositories.html)
-- [Filters (SearchFilter, CollectionFilter, LimitOffset)](https://docs.advanced-alchemy.litestar.dev/latest/reference/filters.html)
+- [Filters (SearchFilter, CollectionFilter, LimitOffset)](https://advanced-alchemy.litestar.dev/latest/reference/filters.html)
 
 ### Pydantic & pydantic-settings
 
