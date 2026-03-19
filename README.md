@@ -1,4 +1,4 @@
-# Article API
+# CMS API
 
 A backend REST API built with Litestar, SQLAlchemy, and PostgreSQL.
 
@@ -8,7 +8,7 @@ A backend REST API built with Litestar, SQLAlchemy, and PostgreSQL.
 
 - [Litestar](https://docs.litestar.dev) — ASGI web framework
 - [SQLAlchemy](https://docs.sqlalchemy.org) — async ORM
-- [Advanced Alchemy](https://advanced-alchemy.litestar.dev/latest/usage/index.html) — repository pattern
+- [Advanced Alchemy](https://docs.litestar.dev/2/tutorials/repository-tutorial/02-repository-introduction.html) — repository pattern
 - [Alembic](https://alembic.sqlalchemy.org) — database migrations
 - [PostgreSQL](https://www.postgresql.org) — database
 - [Docker](https://docs.docker.com) — containerization
@@ -297,24 +297,14 @@ app/
 
 - [pwdlib guide — how to use PasswordHash with bcrypt](https://frankie567.github.io/pwdlib/guide/)
 - [Hashing passwords in Python with bcrypt — GeeksforGeeks](https://www.geeksforgeeks.org/python/hashing-passwords-in-python-with-bcrypt/)
-- [Password hashing using bcrypt in Python — DEV Community](https://dev.to/abbyesmith/password-hashing-using-bcrypt-in-python-2i08)
-- [Python bcrypt tutorial with examples — ZetCode](https://zetcode.com/python/bcrypt/)
-- [Why bcrypt — OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
 
 ### pydantic-settings (BaseSettings + .env)
 
-- [Official pydantic-settings docs](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)
-- [Settings and environment variables — FastAPI docs](https://fastapi.tiangolo.com/advanced/settings/)
-  > FastAPI uses the same pattern we use — great practical example
-- [Getting started with pydantic BaseSettings — Medium](https://medium.com/@giorgio.turtu/pydantic-base-settings-101-simplifying-config-management-in-python-7a16ee7a8a49)
-- [Manage environment variables with pydantic — Towards Data Science](https://towardsdatascience.com/manage-environment-variables-with-pydantic/)
 - [How to load configuration in pydantic — Medium](https://medium.com/@wihlarkop/how-to-load-configuration-in-pydantic-3693d0ee81a3)
 
 ### aiofiles (Async File I/O)
 
-- [aiofiles GitHub — official repo](https://github.com/Tinche/aiofiles)
 - [Working with files asynchronously in Python — Twilio Blog](https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/working-with-files-asynchronously-in-python-using-aiofiles-and-asyncio)
-- [AIOFiles for AsyncIO in Python — Super Fast Python](https://superfastpython.com/aiofiles-for-asyncio-in-python/)
 - [Asynchronous file I/O with aiofiles — Python From Zero To Hero](https://pythonz2h.com/chapter_03_object_oriented_and_advanced_python/series_12_asynchronous_programming_with_asyncio/asynchronous_file_io_aiofiles/)
 
 ### JWT Authentication
@@ -326,30 +316,17 @@ app/
 ### SQLAlchemy Async
 
 - [Async SQLAlchemy docs](https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html)
-- [Using async SQLAlchemy with FastAPI — testdriven.io](https://testdriven.io/blog/fastapi-sqlalchemy/)
-  > Same async patterns we use — good reference
-
-### ASGI vs WSGI
-
-- [ASGI specification](https://asgi.readthedocs.io/en/latest/)
-- [WSGI vs ASGI — Real Python](https://realpython.com/python-web-applications/#wsgi-vs-asgi)
-- [What is ASGI — Litestar docs](https://docs.litestar.dev/2/topics/asgi.html)
 
 ### Dependency Injection in Litestar
 
 - [Litestar DI docs](https://docs.litestar.dev/2/usage/dependency-injection.html)
-- [Dependency injection explained — DigitalOcean](https://www.digitalocean.com/community/tutorials/python-dependency-injection)
 
 ### Repository Pattern
 
-- [Advanced Alchemy repository pattern](https://docs.advanced-alchemy.litestar.dev/latest/usage/repositories.html)
-- [Repository pattern explained — Microsoft docs](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-design)
+- [Repository pattern explained](https://docs.litestar.dev/2/tutorials/repository-tutorial/02-repository-introduction.html)
 
 ### CRUD with SQLAlchemy & Repository Pattern
 
-- [Advanced Alchemy CRUD example — official docs](https://docs.advanced-alchemy.litestar.dev/latest/usage/repositories.html)
 - [Litestar + SQLAlchemy full example — official GitHub](https://github.com/litestar-org/advanced-alchemy/blob/main/examples/litestar/litestar_service.py)
-- [Async CRUD with SQLAlchemy — testdriven.io](https://testdriven.io/blog/fastapi-sqlalchemy/)
-  > Uses FastAPI but same async SQLAlchemy patterns apply
 - [SQLAlchemy ORM tutorial — official docs](https://docs.sqlalchemy.org/en/20/orm/quickstart.html)
 - [Building a REST API with async SQLAlchemy — Medium](https://medium.com/@estretyakov/the-ultimate-async-setup-fastapi-sqlmodel-alembic-pytest-ae5cdfc96064)
