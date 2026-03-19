@@ -8,13 +8,10 @@ A backend REST API built with Litestar, SQLAlchemy, and PostgreSQL.
 
 - [Litestar](https://docs.litestar.dev) — ASGI web framework
 - [SQLAlchemy](https://docs.sqlalchemy.org) — async ORM
-- [Advanced Alchemy](https://docs.advanced-alchemy.litestar.dev) — repository pattern
+- [Advanced Alchemy](https://advanced-alchemy.litestar.dev/latest/usage/index.html) — repository pattern
 - [Alembic](https://alembic.sqlalchemy.org) — database migrations
 - [PostgreSQL](https://www.postgresql.org) — database
 - [Docker](https://docs.docker.com) — containerization
-- [pydantic-settings](https://docs.pydantic.dev/latest/concepts/pydantic_settings/) — settings management
-- [pwdlib](https://frankie567.github.io/pwdlib/) — password hashing
-- [aiofiles](https://github.com/Tinche/aiofiles) — async file operations
 
 ---
 
