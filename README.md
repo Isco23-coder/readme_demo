@@ -262,51 +262,35 @@ app/
 
 - [Repository pattern](https://docs.advanced-alchemy.litestar.dev/latest/usage/repositories.html)
 - [Filters (SearchFilter, CollectionFilter, LimitOffset)](https://docs.advanced-alchemy.litestar.dev/latest/reference/filters.html)
-- [Litestar integration](https://docs.advanced-alchemy.litestar.dev/latest/usage/frameworks/litestar.html)
 
 ### Pydantic & pydantic-settings
 
-- [Pydantic v2 docs](https://docs.pydantic.dev/latest/)
 - [pydantic-settings — managing env vars with BaseSettings](https://docs.pydantic.dev/latest/concepts/pydantic_settings/)
 - [Pydantic v2 model_config migration guide](https://docs.pydantic.dev/latest/concepts/config/)
 
 ### SQLAlchemy & Alembic
 
-- [Async SQLAlchemy](https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html)
 - [Alembic migrations](https://alembic.sqlalchemy.org/en/latest/)
 - [SQLAlchemy mapped columns](https://docs.sqlalchemy.org/en/20/orm/mapping_styles.html)
 
 ### pwdlib — Password Hashing
 
-- [Official docs](https://frankie567.github.io/pwdlib/)
-- [GitHub repo](https://github.com/frankie567/pwdlib)
-- [Why bcrypt for password hashing](https://auth0.com/blog/hashing-in-action-understanding-bcrypt/)
 - [Password hashing best practices](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
 
 ### aiofiles — Async File I/O
 
-- [GitHub repo](https://github.com/Tinche/aiofiles)
-- [PyPI page](https://pypi.org/project/aiofiles/)
-  > "Ordinary local file IO is blocking and cannot easily be made asynchronous. This means doing file IO may interfere with asyncio applications, which shouldn't block the executing thread."
 - [Working with files asynchronously in Python — Twilio Blog](https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/working-with-files-asynchronously-in-python-using-aiofiles-and-asyncio)
 - [AIOFiles for AsyncIO in Python — Super Fast Python](https://superfastpython.com/aiofiles-for-asyncio-in-python/)
 - [Asynchronous File I/O — Python From Zero To Hero](https://pythonz2h.com/chapter_03_object_oriented_and_advanced_python/series_12_asynchronous_programming_with_asyncio/asynchronous_file_io_aiofiles/)
 
 ### JWT
 
-- [JWT introduction — jwt.io](https://jwt.io/introduction)
 - [Understanding JWT — Auth0](https://auth0.com/docs/secure/tokens/json-web-tokens)
 
 ### Docker
 
 - [Docker Compose docs](https://docs.docker.com/compose/)
 - [Dockerfile best practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
-
-### ASGI vs WSGI
-
-- [ASGI explained — Litestar](https://docs.litestar.dev/2/topics/asgi.html)
-- [ASGI specification](https://asgi.readthedocs.io/en/latest/)
-- [WSGI vs ASGI — Real Python](https://realpython.com/python-web-applications/#wsgi-vs-asgi)
 
 ---
 
