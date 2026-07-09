@@ -1,0 +1,60 @@
+FNOL Discussion Summary
+Dom confirmed that FNOL needs to be kicked off and continued from the existing work that was previously built. He mentioned that FNOL had been worked on earlier around December and March, but some information may have been lost, so he will resend the relevant documentation.
+
+The team should spin up the existing FNOL solution and continue improving it, mainly focusing on completing the logic for all benefits. Once the core benefit logic is ready, the team/client can start using it and provide feedback. The plan is to continue iterating through cards/tasks based on the feedback and documents provided.
+
+FNOL was confirmed as one of the current priorities, together with SeriousPoint, production tuning, and getting existing work into production.
+
+Key Points Discussed
+1. FNOL Kickoff
+FNOL needs to be kicked off and restarted with the team. Dom will share the available documentation so the team can continue from the existing build.
+
+2. Existing FNOL Build
+There is already an FNOL solution that was built previously. The team should spin up the existing implementation instead of starting from scratch.
+
+3. Missing / Lost Information
+Some previous FNOL information from the December and March work may have been lost. Dom will send the documentation again to help the team understand the previous scope and logic.
+
+4. Benefit Logic
+The main priority is to sort out the logic for all benefits. The current work needs to support multiple benefits correctly so users can test the FNOL flow properly.
+
+5. Multi-Benefit Handling
+The team discussed related multi-benefit work. The current UI/output appears to show assessment for only one benefit, so the team is updating it to support multi-benefit information and expected outcomes.
+
+6. Client / User Testing
+Once the existing FNOL build is running and the benefit logic is improved, the client/team should be given access to start testing and providing feedback.
+
+7. Iteration Plan
+The team will continue iterating based on feedback, documents, and task cards. The approach is to give users something usable first, then improve it through feedback cycles.
+
+8. Target Go-Live
+FNOL is expected to go live by October. Dom mentioned that there is still some time and that the work should be relatively straightforward because an existing build is already available.
+
+Action Items
+No.	Action Item	Owner	Notes
+1	Kick off FNOL work with the team	Dom / Team	FNOL needs to be restarted and aligned
+2	Share FNOL documentation	Dom	Required because some previous information may have been lost
+3	Spin up the existing FNOL build	Dev Team	Use the previous implementation as the base
+4	Review and complete benefit logic	Dev Team	Logic must work for all benefits
+5	Improve multi-benefit handling	Dev Team	Current flow appears to support only one benefit assessment
+6	Prepare FNOL for client/team testing	Dev Team	Allow users to start testing and giving feedback
+7	Iterate based on feedback and task cards	Team	Continue improvements after testing
+8	Track FNOL toward October go-live	Team	FNOL target live date is October
+Risks / Concerns
+Risk	Impact	Mitigation
+Previous FNOL documentation or knowledge may be incomplete	Team may lose context or duplicate work	Dom will resend documentation
+Multi-benefit logic may not be fully completed	FNOL testing may be blocked or incomplete	Prioritize benefit logic and multi-benefit output
+Feedback may come after users start testing	More iteration may be required	Use cards/tasks to manage feedback and improvements
+Decisions
+FNOL will continue from the existing build.
+Dom will resend FNOL documentation.
+The team will focus on completing benefit logic for all benefits.
+FNOL remains a priority and is targeted to go live by October.
+Next Steps
+Dom to share FNOL documentation with the team.
+Dev team to spin up the existing FNOL implementation.
+Dev team to review the current benefit logic.
+Dev team to update the flow for all benefits and multi-benefit handling.
+Team to prepare a usable version for client/team testing.
+Team to iterate based on feedback and task cards.
+
